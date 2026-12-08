@@ -19,7 +19,7 @@ arbitrary set of products, regions and transformation processes, with partial su
 > This project is at a _proof-of-concept_ stage and has not been released. A substantial
 > part of it was generated with the assistance of an AI model and is still being reviewed.
 > Both the modelling framework (its assumptions and equations) and its software
-> implementation are currently undergoing verification and validation.
+> implementation are currently undergoing verification and validation. 
 >
 > - Results have not yet been validated and should not be used for publications, policy advice, or operational decisions.
 > - The API may change without notice and without backward compatibility.
