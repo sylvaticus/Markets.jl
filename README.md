@@ -36,7 +36,7 @@ duals of the material balances.
 Products are homogeneous by default (Samuelson spatial price equilibrium), or
 imperfect substitutes by origin where you give them an **Armington** elasticity,
 which lets regions cross-haul and links every region's price to supply and
-demand everywhere.
+demand everywhere. 
 
 The engine is sector-agnostic: the same data types describe an oil refinery, a
 steel chain from ore to cars, a fishery under quota or a dairy. The
